@@ -1,0 +1,16 @@
+name = "agentbarn"
+main = "worker.js"
+compatibility_date = "2026-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+routes = [
+  { pattern = "agentbarn.org", custom_domain = true }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "agentbarn-db"
+database_id = "c0631fd9-540f-48e8-8fd6-cab9aa766aae"
+
+[vars]
+BETTER_AUTH_URL = "https://agentbarn.org"
